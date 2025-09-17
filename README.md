@@ -43,10 +43,25 @@ mv prx ~/.local/bin/  # Or /usr/local/bin/ with sudo
 prx "how does rust memory management work"
 ```
 
+### Configuration
+
+Create a config file to set your default preferences:
+
+```bash
+# Initialize config with defaults
+prx --init-config
+```
+
+This creates `~/.config/prx/config.toml`:
+```toml
+browser = "edge"  # Options: edge, chrome, safari
+refocus = true    # Return focus to terminal after opening
+```
+
 ### Options
 
 ```bash
-# Use Chrome instead of Edge
+# Use Chrome instead of default browser
 prx --browser chrome "your query"
 
 # Don't refocus original app
@@ -54,6 +69,9 @@ prx --no-refocus "your query"
 
 # Install Chrome extension
 prx --install-extension
+
+# Initialize configuration file
+prx --init-config
 ```
 
 ## Chrome Extension
