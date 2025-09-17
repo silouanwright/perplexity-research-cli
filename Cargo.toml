@@ -1,0 +1,22 @@
+[package]
+name = "prx"
+version = "0.1.0"
+edition = "2021"
+authors = ["Silouan Wright"]
+description = "Open Perplexity AI in Research mode from terminal"
+license = "MIT"
+repository = "https://github.com/silouanwright/perplexity-research-cli"
+keywords = ["perplexity", "ai", "research", "cli", "search"]
+categories = ["command-line-utilities"]
+
+[[bin]]
+name = "prx"
+path = "src/main.rs"
+
+[dependencies]
+clap = { version = "4.5", features = ["derive"] }
+urlencoding = "2.1"
+dirs = "5.0"
+anyhow = "1.0"
+serde = { version = "1.0", features = ["derive"] }
+toml = "0.8"
